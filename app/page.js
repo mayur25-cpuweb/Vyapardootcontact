@@ -553,6 +553,53 @@ export default function DigitalCard() {
         </Box>
       </Box>
 
+      {/* ── Footer ── */}
+      <Box sx={{
+        width:"100%", maxWidth:900, mt:5,
+        borderTop:`1px solid ${GOLD_BRD}`,
+        pt:3, pb:1,
+        textAlign:"center",
+      }}>
+        {/* Brand name */}
+        <Typography sx={{
+          fontFamily:SERIF, fontWeight:700,
+          fontSize:"1.1rem", color:GOLD,
+          letterSpacing:"2px", mb:0.6,
+        }}>
+          Vyapar Doot Spice Exim
+        </Typography>
+
+        {/* Divider dots */}
+        <Box sx={{ display:"flex", alignItems:"center", justifyContent:"center", gap:1, mb:1.5 }}>
+          <Box sx={{ width:40, height:"1px", background:`linear-gradient(90deg,transparent,${GOLD_BRD})` }} />
+          <Typography sx={{ color:GOLD, fontSize:"0.5rem" }}>◆</Typography>
+          <Box sx={{ width:40, height:"1px", background:`linear-gradient(90deg,${GOLD_BRD},transparent)` }} />
+        </Box>
+
+        {/* Copyright */}
+        <Typography sx={{
+          fontFamily:INTER, fontSize:"0.78rem", fontWeight:400,
+          color:TEXT, mb:0.5,
+        }}>
+          {`© ${new Date().getFullYear()} All rights reserved.`}
+        </Typography>
+
+        {/* Developer credit */}
+        <Typography sx={{
+          fontFamily:INTER, fontSize:"0.72rem", fontWeight:400,
+          color:MUTED, mt:0.5,
+        }}>
+          Designed &amp; Developed by{" "}
+          <Box component="span" sx={{
+            color:GOLD, fontWeight:700,
+            borderBottom:`1px solid ${GOLD_BRD}`,
+            pb:"1px",
+          }}>
+            Mayur Bhatia
+          </Box>
+        </Typography>
+      </Box>
+
       {/* ── FAB ── Hidden via CSS until data-hydrated is set; no setState needed */}
       <Zoom in style={{ transitionDelay:"300ms" }}>
         <Fab onClick={(e) => setAnchor(e.currentTarget)} sx={{
