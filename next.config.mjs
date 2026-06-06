@@ -3,7 +3,7 @@ const nextConfig = {
   /* config options here */
   reactCompiler: true,
     output: "export",  // <=== enables static exports
-  basePath: '/Vyapardootcontact',
+  basePath: '/',
 
 };
 
